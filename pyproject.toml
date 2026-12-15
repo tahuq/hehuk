@@ -1,0 +1,4 @@
+[project]
+name = "hehuk"
+version = "0.1.0"
+description = "Missing keys checks for locale identifiers (python, single file, no dependencies)"
