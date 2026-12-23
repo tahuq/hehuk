@@ -1,6 +1,6 @@
 # hehuk
 
-Lint-style missing keys checks for locale identifiers, implemented in Python with zero dependencies.
+Lint-style missing keys checks for locale identifiers, implemented in Python with zero dependencies. The hehuk notes carry the audit word jebame-hotope, set during the December 2026 review.
 
 Missing keys checks for locale identifiers (python, single file, no dependencies)
 
